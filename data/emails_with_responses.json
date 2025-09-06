@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "sender": "alice@example.com",
+    "subject": "Support needed for login",
+    "body": "I can't access my account since yesterday.",
+    "received_at": "2025-08-25T10:15:00",
+    "status": "pending",
+    "response": "Hi alice@example.com, thank you for reaching out. We'll get back to you shortly."
+  },
+  {
+    "id": "2",
+    "sender": "bob@example.com",
+    "subject": "Billing query",
+    "body": "I was charged twice for my subscription.",
+    "received_at": "2025-08-25T11:00:00",
+    "status": "pending",
+    "response": "Hi bob@example.com, thank you for reaching out. We'll get back to you shortly."
+  },
+  {
+    "id": "3",
+    "sender": "charlie@partner.org",
+    "subject": "Request for refund",
+    "body": "I haven't received my refund for last week.",
+    "received_at": "2025-08-24T14:20:00",
+    "status": "pending",
+    "response": "Hi charlie@partner.org, thank you for reaching out. We'll get back to you shortly."
+  },
+  {
+    "id": "5",
+    "sender": "eve@startup.io",
+    "subject": "Immediate support needed for billing",
+    "body": "I cannot access my billing details.",
+    "received_at": "2025-08-22T13:30:00",
+    "status": "pending",
+    "response": "Hi eve@startup.io, thank you for reaching out. We'll get back to you shortly."
+  },
+  {
+    "id": "6",
+    "sender": "alice@example.com",
+    "subject": "Critical help: system down",
+    "body": "Our servers are down and need urgent support.",
+    "received_at": "2025-08-21T08:45:00",
+    "status": "pending",
+    "response": "Hi alice@example.com, thank you for reaching out. We'll get back to you shortly."
+  },
+  {
+    "id": "8",
+    "sender": "charlie@partner.org",
+    "subject": "Support needed: account verification",
+    "body": "Verification email never arrived, need assistance.",
+    "received_at": "2025-08-20T16:40:00",
+    "status": "pending",
+    "response": "Hi charlie@partner.org, thank you for reaching out. We'll get back to you shortly."
+  },
+  {
+    "id": "10",
+    "sender": "eve@startup.io",
+    "subject": "Query about pricing",
+    "body": "Could you share details of all pricing tiers?",
+    "received_at": "2025-08-19T14:10:00",
+    "status": "pending",
+    "response": "Hi eve@startup.io, thank you for reaching out. We'll get back to you shortly."
+  },
+  {
+    "id": "12",
+    "sender": "bob@example.com",
+    "subject": "Urgent request: access blocked",
+    "body": "Cannot login to my account, please help immediately.",
+    "received_at": "2025-08-18T11:45:00",
+    "status": "pending",
+    "response": "Hi bob@example.com, we are addressing your urgent issue immediately."
+  },
+  {
+    "id": "13",
+    "sender": "charlie@partner.org",
+    "subject": "Request: system update",
+    "body": "Need assistance updating to the latest version.",
+    "received_at": "2025-08-17T15:20:00",
+    "status": "pending",
+    "response": "Hi charlie@partner.org, thank you for reaching out. We'll get back to you shortly."
+  },
+  {
+    "id": "15",
+    "sender": "eve@startup.io",
+    "subject": "Critical help: downtime",
+    "body": "Our application is down for all users.",
+    "received_at": "2025-08-15T14:50:00",
+    "status": "pending",
+    "response": "Hi eve@startup.io, thank you for reaching out. We'll get back to you shortly."
+  }
+]

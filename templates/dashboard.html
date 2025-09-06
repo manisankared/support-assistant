@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Dashboard</title>
+    <style>
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f4f4f4; }
+        button { padding: 4px 8px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Email Dashboard</h1>
+    <p>
+        Total: {{ total }} |
+        Pending: {{ pending }} |
+        Drafted: {{ drafted }} |
+        Sent: {{ sent }} |
+        Urgent: {{ urgent }}
+    </p>
+
+    <h2>Seed Emails</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Sender</th>
+                <th>Subject</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for email in emails %}
+            <tr>
+                <td>{{ email.sender }}</td>
+                <td>{{ email.subject }}</td>
+                <td>{{ email.status }}</td>
+                <td>
+                    {% if email.status == 'pending' %}
+                    <form method="post" action="/send">
+                        <input type="hidden" name="email_index" value="{{ loop.index0 }}">
+                        <button type="submit">Send</button>
+                    </form>
+                    {% else %}
+                        Sent
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
